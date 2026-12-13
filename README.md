@@ -5,34 +5,35 @@
 [![Reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/israeladewumi/wallet-yelp-makefun/reward.svg)](https://make.fun/competitions/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
 A make.fun bounty entry: a worn-out wallet's one-line
-Yelp-style review of the owner who keeps emptying it, with
-star-rating energy, a specific impulse buy and a forgotten
-subscription. Fourteen fresh candidates were scored
-criterion by criterion in kit order, and the top candidates
-were re-graded held-out in reversed order with harsher
-anchors; the winning line won both passes.
+Yelp-style review of its owner, built on one mechanism —
+the emergency note hidden inside the reviewer. Round 1's
+stacked-beats line ranked 2646/4450, so sixteen fresh
+single-mechanism candidates and the standing line were
+scored criterion by criterion in kit order, and the top
+candidates were re-graded held-out in reversed order with
+harsher anchors; the winning line beat the standing line
+in both passes.
 
 ## The line
 
-> 2 stars. Would return if I could: he woke me at 2:17am for a $43 cheese wheel 'for guests' who never came, renewed $14.99 Headspace he naps through, then blamed me for being empty. I love him, sadly.
+> 2 stars. The $20 emergency note he hides in me has survived zero Fridays. Last emergency: $17.25 of tacos because the queue was short. I am his snack accomplice. I love the boy. I fear Fridays.
 
-199 characters, single line, plain ASCII.
+193 characters, single line, plain ASCII.
 
 ## Why it works
 
-- "2 stars. Would return if I could" gives immediate Yelp
-  energy in the wallet's own put-upon voice.
-- Exact amounts, a 2:17am time stamp, an ironic motive
-  (a cheese wheel for guests who never came) and a named
-  subscription he naps through make the complaint
-  specific to this one owner.
-- The sting turns the blame back on the wallet for being
-  empty, and "I love him, sadly" keeps the dig fond
-  rather than cruel. It won the dev pass 24/25 (+2) and
-  the held-out reversed-order re-grade 22/25 (+3).
-- Weakest leg, honestly: "being empty" leans on the stock
-  empty-wallet phrase, so fresher rivals beat it on
-  freshness alone and lose on voice and specificity.
+- One mechanism, no list: a $20 emergency note hidden
+  inside the wallet itself, which has "survived zero
+  Fridays" — a scene only this reviewer could report.
+- The incident is concrete and small: the last emergency
+  was $17.25 of tacos because the queue was short.
+- "I am his snack accomplice. I love the boy. I fear
+  Fridays." keeps the voice put-upon and fond, never
+  cruel. It beat the standing line 24/25 vs 20/25 on the
+  dev pass and 19/25 vs 15/25 held-out.
+- Weakest leg, honestly: beyond "2 stars" there is no
+  explicit Yelp phrase and no forgotten subscription;
+  rivals scored higher there and lost on joke/freshness.
 
 ## Run
 

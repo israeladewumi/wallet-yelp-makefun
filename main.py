@@ -4,28 +4,33 @@ One line, 199 characters at most: a worn-out wallet gives a
 Yelp-style review of the owner who keeps emptying it, with
 star-rating energy and the specifics only a wallet would know.
 
-Draft rationale: measured history says exact amounts, named
-items, a time stamp and an ironic motive are what the judge
-rewards, while abstract mechanisms collapse. The winning
-line stacks all three proven devices inside an explicit
-Yelp frame: a 2:17am cheese wheel bought "for guests" who
-never came, a named Headspace renewal he naps through, and
-a blame-the-wallet sting closed fondly.
+Draft rationale (v2, after R1 ranked the v1 line 2646/4450):
+the v1 line stacked three familiar beats — impulse buy,
+forgotten subscription, blamed for being empty — and landed
+midfield. The Human-mini lesson says one sharp mechanism
+with a turn beats a crowded list, so v2 is built on a single
+physical device only a wallet could report: the $20 emergency
+note hidden inside the reviewer, which has survived zero
+Fridays because the last "emergency" was $17.25 of tacos when
+the queue was short. Setup, concrete incident, then the fond
+two-beat close: "I love the boy. I fear Fridays."
 
-Gate: fourteen fresh candidates were scored per criterion
-in kit order (Yelp wallet review with star energy, joke
-lands, tired first-person voice, specificity, fresh warm
-angle); the winner scored 24/25 on the dev pass (+2 over
-four tied runners-up) and 22/25 in a held-out
-reversed-order harsher re-grade (+3), so it replaced the
-initial split-rating draft. Record:
-wallet-yelp-gate-0105-dec13.md.
+Gate: sixteen fresh single-mechanism candidates and the
+standing v1 line were scored per criterion in kit order
+(Yelp wallet review with star energy, joke lands, tired
+first-person voice, specificity, fresh warm angle). The
+winner scored 24/25 on the dev pass against the standing
+line's 20/25 (+4) and 19/25 in a held-out reversed-order
+harsher re-grade against 15/25 (+4), topping the field in
+both passes, so it replaces v1 for round 2. Record:
+wallet-yelp-gate-0905-dec13.md.
 
-Weakest leg, honestly: criterion 5, since "blamed me for
-being empty" leans on the stock empty-wallet phrase; the
-blame reversal and fond close reframe it, but fresher
-rivals beat it on freshness alone and lose on voice and
-named-subscription specificity.
+Weakest leg, honestly: criterion 1. Beyond "2 stars" there
+is no explicit Yelp phrase and no forgotten subscription;
+the specific spend is an impulse buy only. Rivals with a
+named subscription scored higher there and lost on joke and
+freshness. The bet, per the R1 evidence, is that one sharp
+mechanism beats the checklist that ranked 2646/4450.
 
 The program is deterministic, uses only the standard library,
 writes exactly one pinned line to /output/entry.txt with no
@@ -36,21 +41,21 @@ import os
 import sys
 
 ENTRY = (
-    "2 stars. Would return if I could: he woke me at 2:17am "
-    "for a $43 cheese wheel 'for guests' who never came, "
-    "renewed $14.99 Headspace he naps through, then blamed "
-    "me for being empty. I love him, sadly."
+    "2 stars. The $20 emergency note he hides in me has "
+    "survived zero Fridays. Last emergency: $17.25 of tacos "
+    "because the queue was short. I am his snack accomplice. "
+    "I love the boy. I fear Fridays."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
-PINNED_LENGTH = 199
+PINNED_LENGTH = 193
 
 REQUIRED_PHRASES = (
-    "2 stars. Would return if I could:",
-    "he woke me at 2:17am",
-    "$43 cheese wheel 'for guests' who never came",
-    "renewed $14.99 Headspace he naps through",
-    "then blamed me for being empty. I love him, sadly.",
+    "2 stars. The $20 emergency note he hides in me",
+    "has survived zero Fridays.",
+    "Last emergency: $17.25 of tacos",
+    "because the queue was short.",
+    "I am his snack accomplice. I love the boy. I fear Fridays.",
 )
 
 
@@ -59,7 +64,7 @@ def validate(text):
     if not 1 <= len(text) <= 199:
         raise ValueError("entry must be between 1 and 199 characters")
     if len(text) != PINNED_LENGTH:
-        raise ValueError("entry length is pinned at 199 characters")
+        raise ValueError("entry length is pinned at 193 characters")
     if "\n" in text or "\r" in text:
         raise ValueError("entry must be a single line")
     if text != text.strip():
@@ -96,7 +101,7 @@ def main():
     if read_back_bytes.endswith(b"\n"):
         raise RuntimeError("output must not end with a newline")
     if len(read_back_bytes) != PINNED_LENGTH:
-        raise RuntimeError("output byte count is not 199")
+        raise RuntimeError("output byte count is not 193")
     return 0
 
 
